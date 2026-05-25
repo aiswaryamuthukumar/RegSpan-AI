@@ -1,0 +1,49 @@
+# Virtual Environment
+venv/
+.env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+
+# Gmail OAuth Tokens
+token.json
+credentials.json
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# SQLite (if used later)
+*.sqlite3
+*.db
+
+# Testing
+.pytest_cache/
+
+# Build Files
+dist/
+build/
+
+# Node Modules (frontend later)
+node_modules/
+
+# Coverage Reports
+htmlcov/
+.coverage
+
+# Temporary Files
+temp/
+tmp/
